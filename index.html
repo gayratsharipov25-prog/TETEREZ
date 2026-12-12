@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1b">
+  <title>TETRIS 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark">T</div>
+      <div><p class="eyebrow">ARCADE CLASSIC</p><h1>TETRIS <span>2027</span></h1></div>
+      <div class="status"><i></i> ONLINE</div>
+    </header>
+    <section class="game-layout">
+      <aside class="side-panel">
+        <div class="stat-card"><span>BALL</span><strong id="score">000000</strong></div>
+        <div class="stat-card"><span>REKORD</span><strong id="best">000000</strong></div>
+        <div class="stat-card"><span>LEVEL</span><strong id="level">01</strong></div>
+        <div class="next-card"><span class="panel-label">KEYINGI BLOK</span><canvas id="next" width="120" height="100"></canvas></div>
+      </aside>
+      <div class="board-wrap">
+        <div class="board-heading"><span>O‘YIN MAYDONI</span><span id="state">TAYYOR</span></div>
+        <canvas id="board" width="300" height="600" aria-label="Tetris o'yin maydoni"></canvas>
+        <div class="overlay" id="overlay"><div class="overlay-box"><div class="mini-logo">T</div><h2 id="overlay-title">TAYYORMISAN?</h2><p id="overlay-text">Bloklarni joylashtir va qatorlarni to‘ldir!</p><button id="start">BOSHLASH</button></div></div>
+      </div>
+      <aside class="side-panel help-panel">
+        <div class="next-card"><span class="panel-label">BOSHQARUV</span><p>← → <small>Harakat</small></p><p>↑ <small>Aylantirish</small></p><p>↓ <small>Tez tushirish</small></p><p>SPACE <small>Pastga tashlash</small></p><p>P <small>Pauza</small></p></div>
+        <div class="tip">💡 <span>Maslahat: to‘liq qatorlarni yo‘qotib, ko‘proq ball to‘pla!</span></div>
+      </aside>
+    </section>
+    <section class="mobile-controls" aria-label="Telefon boshqaruvlari">
+      <button data-action="left">◀</button><button data-action="rotate">↻</button><button data-action="right">▶</button><button data-action="down">▼</button><button data-action="drop" class="drop">DROP</button>
+    </section>
+    <footer>© 2027 TETRIS ARCADE <span>•</span> YAXSHI O‘YIN!</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
